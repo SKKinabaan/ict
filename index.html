@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portal Semakan DELIMa SK Kinabaan</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<div class="logo">
+<img src="logo-kpm.png">
+<img src="logo-delima.png">
+<img src="logo-sk.png">
+</div>
+
+<h1>PORTAL SEMAKAN ID DELIMa</h1>
+
+<h3>Sekolah Kebangsaan Kinabaan</h3>
+
+<p>Tambunan, Sabah</p>
+
+</div>
+
+<div class="card">
+
+<h2>
+<i class="fa-solid fa-magnifying-glass"></i>
+Semakan Akaun DELIMa
+</h2>
+
+<input
+type="text"
+id="nokp"
+placeholder="Masukkan No. KP / MyKid tanpa sengkang">
+
+<button onclick="semakData()">
+
+<i class="fa-solid fa-search"></i>
+
+SEMAK
+
+</button>
+
+<div id="loading"></div>
+
+<div id="result" class="hidden">
+
+<div class="row">
+
+<label>Nama</label>
+
+<input id="nama" readonly>
+
+</div>
+
+<div class="row">
+
+<label>Kelas</label>
+
+<input id="kelas" readonly>
+
+</div>
+
+<div class="row">
+
+<label>ID DELIMa</label>
+
+<div class="copyBox">
+
+<input id="idDelima" readonly>
+
+<button onclick="copyID()">
+
+<i class="fa-regular fa-copy"></i>
+
+</button>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<label>Kata Laluan</label>
+
+<div class="copyBox">
+
+<input
+type="password"
+id="password"
+readonly>
+
+<button onclick="togglePassword()">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+<button onclick="copyPassword()">
+
+<i class="fa-regular fa-copy"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+
+<h3>Pertanyaan</h3>
+
+<p>
+
+📞 019-8714947
+
+<br>
+
+Cikgu Terrence Louis
+
+(Guru DELIMa)
+
+</p>
+
+<p>
+
+📧 xba1206@moe.edu.my
+
+</p>
+
+<hr>
+
+<p>
+
+© 2026
+
+Portal ICT
+
+Sekolah Kebangsaan Kinabaan
+
+Tambunan
+
+</p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
